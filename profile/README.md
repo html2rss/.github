@@ -17,3 +17,4 @@ website on the internet.
 - [Community Forum](https://github.com/orgs/html2rss/discussions) - Discussions, Q&A, and community support
 - [Kanban Board](https://github.com/orgs/html2rss/projects/3/views/1) - Development progress and roadmap
 - [Project Website](https://html2rss.github.io/) - Documentation, tutorials, and guides
+- [Sponsor](https://github.com/sponsors/gildesmarais) - Fund maintenance of html2rss and its site configs
