@@ -8,6 +8,7 @@ This repository holds the html2rss organization profile and the default communit
 - [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md): community standards
 - [.github/ISSUE_TEMPLATE/](.github/ISSUE_TEMPLATE/): issue forms
 - [PULL_REQUEST_TEMPLATE.md](PULL_REQUEST_TEMPLATE.md): pull request template
+- [FUNDING.yml](FUNDING.yml): Sponsor button for repositories without their own
 
 A repository's own copy of any of these files overrides the default.
 
