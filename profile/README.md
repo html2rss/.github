@@ -11,6 +11,7 @@ website on the internet.
 - [html2rss-configs](https://github.com/html2rss/html2rss-configs) - Curated feed configs, packaged as the `html2rss-configs` gem and listed in the Feed Directory.
 - [html2rss.github.io](https://github.com/html2rss/html2rss.github.io) - Documentation site and feed directory presentation.
 - [botasaurus-scrape-api](https://github.com/html2rss/botasaurus-scrape-api) - Dockerized API that fetches JavaScript-rendered pages with Botasaurus.
+- [workspace](https://github.com/html2rss/workspace) - Clone once and run `make bootstrap` to check out every repository above side by side.
 
 ## 🔗 Quick Links
 

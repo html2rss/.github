@@ -23,6 +23,16 @@ Each repository documents its own setup, tests, and lint gates in its `README.md
 - [html2rss.github.io](https://github.com/html2rss/html2rss.github.io#readme)
 - [botasaurus-scrape-api](https://github.com/html2rss/botasaurus-scrape-api#readme)
 
+### Work on several repositories at once
+
+To work across repositories, clone the [workspace](https://github.com/html2rss/workspace) once. It checks out every repository side by side:
+
+```sh
+git clone https://github.com/html2rss/workspace html2rss && cd html2rss && make bootstrap
+```
+
+`make status` shows the branch and changes in each repository. `make sync` fetches all of them and fast-forwards clean default branches. `make help` lists the rest.
+
 ## Conduct and security
 
 Participation is governed by the [Code of Conduct](CODE_OF_CONDUCT.md). Report security issues privately as described in [SECURITY.md](SECURITY.md), never in public issues.
