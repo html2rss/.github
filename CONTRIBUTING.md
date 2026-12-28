@@ -15,6 +15,8 @@ Thanks for helping. Pick the right channel first:
 
 ## Setup and checks
 
+New here? Start at [Development setup](https://html2rss.github.io/get-involved/development-setup/): clone the workspace, run `make bootstrap` and `make doctor`.
+
 Each repository documents its own setup, tests, and lint gates in its `README.md` and `AGENTS.md`. Follow the one in the repository you are changing:
 
 - [html2rss](https://github.com/html2rss/html2rss#readme)
